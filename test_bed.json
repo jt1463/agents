@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "prompt": "Who won the India vs Pakistan Group A match on Feb 15?",
+        "scoreboard_res": "The India vs Pakistan match on February 15 is not currently available in the provided updates. For the latest details on that match, please refer to the live scores page.",
+        "hopscript_res": "India won the Group A match against Pakistan on February 15, 2015, by 76 runs.",
+        "direct_llm": "On February 15, 2015, India played against Pakistan in a Group A match during the ICC Cricket World Cup. India won that match by 76 runs. India scored 300 runs for the loss of 7 wickets, and Pakistan was dismissed for 224 runs."
+    },
+    {
+        "id": 2,
+        "prompt": "What was the result of NZ vs Afghanistan in Group D?",
+        "scoreboard_res": "New Zealand won the match against Afghanistan by 5 wickets, successfully chasing down the target of 183 runs.",
+        "hopscript_res": "As of now, the specific outcome of the match between New Zealand and Afghanistan in Group D of the ICC Cricket World Cup 2023-24 is not available due to access restrictions on the source information. Afghanistan scored 182 for 6, but the result of the match has not been provided.",
+        "direct_llm": "In the ICC Men's Cricket World Cup 2023, New Zealand faced Afghanistan in a Group D match on October 18, 2023. New Zealand won the match convincingly by 149 runs. They set a target of 300 runs for Afghanistan, who were bowled out for 150. If you need more detailed statistics or highlights from the match, feel free to ask!"
+    },
+    {
+        "id": 3,
+        "prompt": "Did Australia qualify for the Super 8s in 2026?",
+        "scoreboard_res": "Australia has been eliminated from the Super 8 stage in the T20 World Cup 2026 after Zimbabwe's match against Ireland was washed out. Currently, Sri Lanka and Zimbabwe have confirmed their spots, and Australia, despite their upcoming match against Oman, cannot advance. It's a disappointing end for the 2021 champions.",
+        "hopscript_res": "No, Australia did not qualify for the Super Eights stage in the 2026 ICC Men's T20 World Cup. They are set to co-host the next tournament in 2028 and will automatically gain entry for that event, but they were not mentioned as one of the teams advancing in the 2026 tournament.",
+        "direct_llm": "As of my last update in October 2023, I do not have specific information about events that took place after that date, including the qualification of Australia for the Super 8s in any tournament in 2026. You may want to check the latest sports news or official tournament updates for the most current information."
+    },
+    {
+        "id": 4,
+        "prompt": "What is the live score of NZ vs Pakistan Super 8 match today?",
+        "scoreboard_res": "Scoreboard Agent Error: list index out of range",
+        "hopscript_res": "The 41st match of the ICC Men's T20 World Cup 2026 between New Zealand and Pakistan was abandoned due to rain without any play. Therefore, there is no live score for the match. Both teams were awarded one point each, and the match did not take place.",
+        "direct_llm": "I\u2019m unable to provide live updates or scores from ongoing events, including cricket matches. To get the latest scores for the NZ vs Pakistan Super 8 match, I recommend checking a reliable sports news website, a sports app, or live streaming services."
+    },
+    {
+        "id": 5,
+        "prompt": "How many runs did India win by against Namibia in Group A?",
+        "scoreboard_res": "India won by 93 runs against Namibia in Group A of the T20 World Cup.",
+        "hopscript_res": "India won by 9 wickets against Namibia in their match in the T20 World Cup 2021.",
+        "direct_llm": "India won against Namibia by 9 wickets in their Group A match during the ICC T20 World Cup 2021."
+    },
+    {
+        "id": 6,
+        "prompt": "Who is the top run scorer for England so far in the 2026 WC?",
+        "scoreboard_res": "As of now, the report does not mention any specific player from England as a top run scorer in the T20 World Cup 2026. The highest overall run scorer currently is New Zealand's Tim Seifert with 173 runs. For detailed statistics related specifically to England players, additional updates may be required.",
+        "hopscript_res": "The summary provided does not include information on the top run scorer for England in the 2026 T20 World Cup, as it primarily focuses on the top players from other teams and the overall tournament standings. If you need specific details about England's top run scorer, further information or data about their matches would be required.",
+        "direct_llm": "I'm sorry, but I don't have access to real-time data or events that have occurred after October 2023, including information about the 2026 Cricket World Cup. To find the current top run scorer for England in that tournament, I recommend checking the latest sports news or official cricket websites for real-time updates."
+    },
+    {
+        "id": 7,
+        "prompt": "Which teams from Group B made it to the Super 8s?",
+        "scoreboard_res": "From Group B, Sri Lanka and Zimbabwe have qualified for the Super 8s stage of the T20 World Cup. Sri Lanka advanced with victories over Australia, Ireland, and Oman, while Zimbabwe secured their spot after a washed-out match against Ireland.",
+        "hopscript_res": "From Group B, the teams that made it to the Super 8s are Sri Lanka and Zimbabwe.",
+        "direct_llm": "As of my last knowledge update in October 2023, the specifics of which teams from Group B made it to the Super 8s can depend on the context, such as the specific tournament you're referring to (e.g., ICC T20 World Cup, ICC Cricket World Cup, or another sporting event). If you provide the name of the tournament or the year, I can give you more information or help you find out which teams advanced."
+    },
+    {
+        "id": 8,
+        "prompt": "What was the margin of victory for West Indies against Nepal?",
+        "scoreboard_res": "Nepal won by 90 runs, marking a historic defeat for the West Indies, who were bowled out for just 83 runs.",
+        "hopscript_res": "Nepal defeated the West Indies by 19 runs in the match on September 27, 2025. Therefore, the margin of victory for Nepal, not West Indies, was 19 runs.",
+        "direct_llm": "The West Indies won against Nepal by a margin of 101 runs in their ICC Cricket World Cup 2023 match on October 6, 2023."
+    },
+    {
+        "id": 9,
+        "prompt": "Did South Africa remain unbeaten in the group stages?",
+        "scoreboard_res": "Yes, South Africa completed the group stage unbeaten, securing a comprehensive victory over the UAE to finish with a perfect record in Group D of the ICC Men\u2019s T20 World Cup 2026.",
+        "hopscript_res": "Yes, South Africa remained unbeaten in the group stages of the T20 World Cup.",
+        "direct_llm": "Yes, South Africa remained unbeaten in the group stages of the 2023 Cricket World Cup, finishing at the top of their group. They had a strong performance throughout the group matches. If you need more specific details about their matches or statistics, feel free to ask!"
+    },
+    {
+        "id": 10,
+        "prompt": "Where is the India vs South Africa Super 8 match being held tomorrow?",
+        "scoreboard_res": "The India vs South Africa Super 8 match is scheduled to take place tomorrow, but the specific venue details are not provided in the current update. Please check back later for confirmation on the location.",
+        "hopscript_res": "The India vs South Africa Super 8 match is being held at the Narendra Modi Stadium in Ahmedabad.",
+        "direct_llm": "I'm sorry, but I don't have real-time information or updates about specific events occurring after October 2023. To find out where the India vs South Africa Super 8 match is being held, I recommend checking official sports news websites, tournament schedules, or the official social media accounts of the involved teams or cricket boards."
+    }
+]
